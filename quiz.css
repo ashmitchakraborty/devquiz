@@ -1,0 +1,116 @@
+/* Basics */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 600px;
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Question Section */
+#question-text {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* Answer Buttons */
+.btn-grid {
+    display: grid;
+    gap: 10px;
+}
+
+.btn {
+    background-color: #1a1a1a;
+    border: 1px solid #444;
+    color: #fff;
+    padding: 15px;
+    text-align: left;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 1rem;
+}
+
+.btn:hover {
+    background-color: #333;
+    border-color: #fff;
+}
+
+/* Feedback Classes */
+.btn.correct {
+    background-color: #2e7d32; /* Green */
+    border-color: #4caf50;
+}
+
+.btn.wrong {
+    background-color: #c62828; /* Red */
+    border-color: #ef5350;
+}
+
+/* Next Button */
+.next-btn {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    float: right;
+    border-radius: 2px;
+}
+
+.hide {
+    display: none;
+}
+
+/* Progress Bar */
+.progress-container {
+    width: 100%;
+    background-color: #222;
+    height: 5px;
+    margin-top: 60px; /* Spacing from buttons */
+    border-radius: 5px;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #fff;
+    width: 0%;
+    transition: width 0.3s;
+}

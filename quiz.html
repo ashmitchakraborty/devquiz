@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevQuiz | Interactive Task</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <div class="logo">DevQuiz.</div>
+            <div class="score-board">Score: <span id="score">0</span></div>
+        </header>
+
+        <div class="quiz-box">
+            <div id="quiz-content">
+                <h2 id="question-text">Question goes here?</h2>
+                <div id="answer-buttons" class="btn-grid">
+                    </div>
+            </div>
+            
+            <button id="next-btn" class="next-btn hide">Next Question</button>
+            
+            <div class="progress-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-script.js"></script>
+</body>
+</html>
